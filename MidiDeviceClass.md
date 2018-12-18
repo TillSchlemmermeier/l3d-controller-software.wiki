@@ -2,6 +2,7 @@ MidiDiviceInitFile
 -Map Midi Adresses
 -specify Return Channels 
 -initial values
+-Button States ( midi Fighter) ? 
 
 MidiDeviceClass
 
@@ -16,6 +17,9 @@ MidiDeviceClass
 
 -sendMidiValues
 -- set LEDs on Device
+
+-logSignals
+--log input and output signals to console
   
 
 
