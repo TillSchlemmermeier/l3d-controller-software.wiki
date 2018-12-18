@@ -6,19 +6,19 @@
 
 #  MidiDeviceClass
 
-##init
+## init
 * -- Load Device Config
 * -- Initialize Device LEDS and Initialze thei return adresses(Dictionary ?)
 * -- Initialize Midi-Values
 * -- Initialize Dictionary With specific Keys for the Midi-Values
 
-##readMidiValues
+## readMidiValues
 -- returns current MidiValues -> CubeWorld Interface
 
-##sendMidiValues
+## sendMidiValues
 -- set LEDs on Device
 
-##logSignals
+## logSignals
 --log input and output signals to console
   
 
